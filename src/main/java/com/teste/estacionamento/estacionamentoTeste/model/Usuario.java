@@ -1,12 +1,11 @@
 
-package com.teste.estacionamento.estacionamentoTeste.entity;
+package com.teste.estacionamento.estacionamentoTeste.model;
 
 //troquei Entity por *, ou seja, jakarta.persistence.entity por jakarta.persistence.*
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import lombok.Data;
 
-import javax.management.relation.Role;
 import java.io.Serializable;
 import java.time.LocalDateTime;
 

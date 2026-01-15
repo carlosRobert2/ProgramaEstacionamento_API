@@ -1,4 +1,4 @@
-package com.teste.estacionamento.estacionamentoTeste.entity;
+package com.teste.estacionamento.estacionamentoTeste.model;
 
 //troquei Entity por *, ou seja, jakarta.persistence.entity por jakarta.persistence.*
 import jakarta.persistence.*;
